@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/fondo"
+    tools:context=".productos.RegistrarProductoActivity">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        app:cardCornerRadius="30dp"
+        app:cardElevation="20dp">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:background="@drawable/combined_background"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <!-- Título -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="NUEVO PRODUCTO"
+                    android:textAlignment="center"
+                    android:textColor="@color/teal_200"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="5dp" />
+
+                <!-- Subtítulo -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Registrar perfil de aluminio"
+                    android:textAlignment="center"
+                    android:textColor="@color/teal_200"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="20dp" />
+
+                <!-- CATEGORÍA (Perfil) -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="📦 CATEGORÍA"
+                    android:textColor="@color/teal_200"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp" />
+
+                <Spinner
+                    android:id="@+id/spinnerPerfil"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/custom_edittext"
+                    android:padding="8dp"
+                    android:spinnerMode="dropdown" />
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="15dp"
+                    android:background="@color/teal_200"
+                    android:alpha="0.3" />
+
+                <!-- MULTIMEDIA -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="📷 MULTIMEDIA"
+                    android:textColor="@color/teal_200"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginBottom="10dp">
+
+                    <Button
+                        android:id="@+id/btnTomarFoto"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="5dp"
+                        android:backgroundTint="@color/purple"
+                        android:text="📷 TOMAR FOTO"
+                        android:textColor="@color/teal_200"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        app:cornerRadius="15dp"
+                        app:strokeColor="@color/blue_border"
+                        app:strokeWidth="2dp" />
+
+                    <Button
+                        android:id="@+id/btnSubirGaleria"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        android:backgroundTint="@color/purple"
+                        android:text="🖼️ SUBIR GALERÍA"
+                        android:textColor="@color/teal_200"
+                        android:textSize="12sp"
+                        app:cornerRadius="15dp"
+                        app:strokeColor="@color/blue_border"
+                        app:strokeWidth="2dp" />
+                    <Button
+                        android:id="@+id/seleccionarGaleria"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        android:backgroundTint="@color/purple"
+                        android:text="🖼️ seleccionar"
+                        android:textColor="@color/teal_200"
+                        android:textSize="12sp"
+                        app:cornerRadius="15dp"
+                        app:strokeColor="@color/teal_200"
+                        app:strokeWidth="2dp" />
+                </LinearLayout>
+
+                <!-- Previsualización de Imagen -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="PREVISUALIZACIÓN DE IMAGEN"
+                    android:textColor="@color/teal_200"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp" />
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="210dp"
+                    android:layout_marginBottom="15dp"
+                    app:cardCornerRadius="15dp"
+                    app:cardElevation="8dp">
+
+                    <ImageView
+                        android:id="@+id/imgPreviewProducto"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/combined_background"
+                        android:background="@color/purple"
+                        android:contentDescription="Preview del producto" />
+                </androidx.cardview.widget.CardView>
+
+                <Button
+                    android:id="@+id/btnQuitarFoto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_gravity="end"
+                    android:layout_marginBottom="10dp"
+                    android:backgroundTint="@android:color/transparent"
+                    android:text="❌ Quitar Imagen"
+                    android:textColor="@color/teal_200"
+                    android:textSize="11sp"
+                    android:visibility="gone"
+                    app:cornerRadius="15dp"
+                    app:strokeColor="@color/teal_200"
+                    app:strokeWidth="1dp" />
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginBottom="15dp"
+                    android:background="@color/teal_200"
+                    android:alpha="0.3" />
+
+                <!-- DETALLES DEL PRODUCTO -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="📝 DETALLES DEL PRODUCTO"
+                    android:textColor="@color/teal_200"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp" />
+
+                <!-- Nombre del Producto -->
+                <EditText
+                    android:id="@+id/etNombreProducto"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/custom_edittext"
+
+                    android:drawablePadding="8dp"
+                    android:hint="Nombre del Producto"
+                    android:padding="8dp"
+                    android:textColor="@color/teal_200"
+                    android:textColorHint="@color/teal_200"
+                    android:layout_marginBottom="10dp" />
+                <!-- Código del Perfil -->
+                <EditText
+                    android:id="@+id/etCodigoPerfil"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/custom_edittext"
+                    android:drawablePadding="8dp"
+                    android:hint="Código del Perfil (Ej: AL-001)"
+                    android:padding="8dp"
+                    android:textColor="@color/teal_200"
+                    android:textColorHint="@color/teal_200"
+                    android:inputType="textCapCharacters"
+                    android:layout_marginBottom="10dp" />
+
+                <!-- MEDIDAS -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="📏 Medidas del Perfil (mm)"
+                    android:textColor="@color/teal_200"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="10dp">
+
+                    <EditText
+                        android:id="@+id/etLadoA"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="5dp"
+                        android:background="@drawable/custom_edittext"
+                        android:hint="Lado A"
+                        android:inputType="numberDecimal"
+                        android:padding="8dp"
+                        android:textAlignment="center"
+                        android:textColor="@color/teal_200"
+                        android:textColorHint="@color/teal_200" />
+
+                    <EditText
+                        android:id="@+id/etLadoB"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        android:background="@drawable/custom_edittext"
+                        android:hint="Lado B"
+                        android:inputType="numberDecimal"
+                        android:padding="8dp"
+                        android:textAlignment="center"
+                        android:textColor="@color/teal_200"
+                        android:textColorHint="@color/teal_200" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="10dp">
+
+                    <EditText
+                        android:id="@+id/etLadoC"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="5dp"
+                        android:background="@drawable/custom_edittext"
+                        android:hint="Lado C"
+                        android:inputType="numberDecimal"
+                        android:padding="8dp"
+                        android:textAlignment="center"
+                        android:textColor="@color/teal_200"
+                        android:textColorHint="@color/teal_200" />
+
+                    <EditText
+                        android:id="@+id/etLadoD"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        android:background="@drawable/custom_edittext"
+                        android:hint="Lado D"
+                        android:inputType="numberDecimal"
+                        android:padding="8dp"
+                        android:textAlignment="center"
+                        android:textColor="@color/teal_200"
+                        android:textColorHint="@color/teal_200" />
+                </LinearLayout>
+
+                <!-- Precio -->
+                <EditText
+                    android:id="@+id/etPrecio"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/custom_edittext"
+                    android:hint="Precio (Bs.)"
+                    android:inputType="numberDecimal"
+                    android:padding="8dp"
+                    android:textColor="@color/teal_200"
+                    android:textColorHint="@color/teal_200"
+                    android:layout_marginBottom="10dp" />
+
+                <!-- Stock -->
+                <EditText
+                    android:id="@+id/etStock"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/custom_edittext"
+                    android:hint="Stock Disponible"
+                    android:inputType="number"
+                    android:padding="8dp"
+                    android:textColor="@color/teal_200"
+                    android:textColorHint="@color/teal_200"
+                    android:layout_marginBottom="10dp" />
+
+                <!-- Descripción -->
+                <EditText
+                    android:id="@+id/etDescripcion"
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:background="@drawable/custom_edittext"
+                    android:gravity="top|start"
+                    android:hint="Descripción del producto (opcional)"
+                    android:inputType="textMultiLine"
+                    android:lines="4"
+                    android:maxLines="6"
+                    android:padding="8dp"
+                    android:textColor="@color/teal_200"
+                    android:textColorHint="@color/teal_200"
+                    android:layout_marginBottom="15dp" />
+
+                <!-- ProgressBar -->
+                <ProgressBar
+                    android:id="@+id/progressBar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="15dp"
+                    android:visibility="gone" />
+
+                <!-- Botones -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="10dp">
+
+                    <Button
+                        android:id="@+id/btnGuardar"
+                        android:layout_width="0dp"
+                        android:layout_height="60dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="5dp"
+                        android:backgroundTint="@color/purple"
+                        android:text="✓ GUARDAR"
+                        android:textColor="@color/teal_200"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:cornerRadius="20dp"
+                        app:strokeColor="@color/blue_border"
+                        app:strokeWidth="2dp" />
+
+                    <Button
+                        android:id="@+id/btnCancelar"
+                        android:layout_width="0dp"
+                        android:layout_height="60dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        android:backgroundTint="@android:color/transparent"
+                        android:text="✕ CANCELAR"
+                        android:textColor="@color/teal_200"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:cornerRadius="20dp"
+                        app:strokeColor="@color/teal_200"
+                        app:strokeWidth="2dp" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

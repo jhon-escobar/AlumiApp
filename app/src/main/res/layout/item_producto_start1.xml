@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="#0F172A"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="4dp"
+    android:layout_marginHorizontal="8dp"
+    android:gravity="center_vertical">
+
+    <!-- Icono de calendario -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📅"
+        android:textSize="20sp"
+        android:layout_marginEnd="12dp" />
+
+    <!-- Fecha -->
+    <TextView
+        android:id="@+id/tvFechaHeader"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Hoy - 09/11/2025"
+        android:textColor="#F0F9FF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Cantidad de ventas -->
+    <TextView
+        android:id="@+id/tvCantidadVentas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="5 venta(s)"
+        android:textColor="#94A3B8"
+        android:textSize="13sp"
+        android:background="@drawable/badge_descuento"
+        android:backgroundTint="#1E293B"
+        android:padding="8dp" />
+
+</LinearLayout>

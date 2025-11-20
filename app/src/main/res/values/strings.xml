@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ya existentes en tu app -->
+    <string name="app_name">AluminApp</string>
+
+    <!-- USUARIOS - Títulos y descripciones -->
+    <string name="registrar_usuario_titulo">Registrar Usuario</string>
+    <string name="registrar_usuario_desc">Completar todos los datos</string>
+    <string name="editar_usuario_titulo">Editar Usuario</string>
+    <string name="editar_usuario_desc">Modificar información del usuario</string>
+
+    <!-- USUARIOS - Foto de perfil -->
+    <string name="foto_perfil_titulo">📷 Foto de Perfil (Opcional)</string>
+    <string name="foto_perfil_titulo_editar">📷 Foto de Perfil</string>
+    <string name="btn_seleccionar_foto">📷 Seleccionar Foto</string>
+    <string name="btn_cambiar_foto">📷 Cambiar Foto</string>
+    <string name="btn_quitar_foto">❌ Quitar</string>
+    <string name="foto_perfil_desc">Foto de perfil</string>
+
+    <!-- USUARIOS - Información personal -->
+    <string name="info_personal_titulo">👤 Información Personal</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_apellido">Apellido</string>
+    <string name="hint_email">Correo Electrónico</string>
+    <string name="hint_telefono">Teléfono</string>
+    <string name="hint_direccion">Dirección</string>
+
+    <!-- USUARIOS - Rol -->
+    <string name="rol_usuario_titulo">👑 Rol del Usuario</string>
+
+    <!-- USUARIOS - Credenciales -->
+    <string name="credenciales_titulo">🔐 Credenciales de Acceso</string>
+    <string name="cambiar_password_titulo">🔐 Cambiar Contraseña (Opcional)</string>
+    <string name="cambiar_password_desc">Deja en blanco si no deseas cambiarla</string>
+    <string name="hint_password">Contraseña (min. 6 caracteres)</string>
+    <string name="hint_password_simple">Contraseña</string>
+    <string name="hint_password_confirm">Confirmar Contraseña</string>
+    <string name="hint_password_nueva">Nueva Contraseña</string>
+    <string name="hint_password_nueva_confirm">Confirmar Nueva Contraseña</string>
+
+    <!-- USUARIOS - Botones -->
+    <string name="btn_registrar_usuario">✅ REGISTRAR USUARIO</string>
+    <string name="btn_actualizar_usuario">✅ ACTUALIZAR USUARIO</string>
+    <string name="btn_cancelar">❌ Cancelar</string>
+
+    <!-- Content Descriptions -->
+    <string name="desc_info_roles">Información de roles</string>
+    <string name="desc_editar_usuario">Editar usuario</string>
+    <string name="desc_eliminar_usuario">Eliminar usuario</string>
+
+
+    <!-- ==================== STRINGS DE CLIENTES ==================== -->
+    <string name="editar_cliente">Editar Cliente</string>
+    <string name="eliminar_cliente">Eliminar Cliente</string>
+    <string name="registrar_cliente">Registrar Cliente</string>
+    <string name="ver_clientes">Ver Clientes</string>
+    <string name="sin_clientes">No hay clientes registrados</string>
+    <string name="cliente_minorista">Cliente Minorista</string>
+    <string name="cliente_mayorista">Cliente Mayorista</string>
+    <string name="tipo_cliente">Tipo de Cliente</string>
+    <string name="buscar_cliente">Buscar cliente…</string>
+    <string name="foto_perfil">Foto de Perfil</string>
+    <string name="nombre_cliente">Nombre del Cliente</string>
+    <string name="email_cliente">Email del Cliente</string>
+    <string name="telefono_cliente">Teléfono del Cliente</string>
+    <string name="direccion_cliente">Dirección del Cliente</string>
+
+    <!-- START ACTIVITY -->
+    <string name="titulo_app">Aluminova - Catálogo</string>
+    <string name="subtitulo_app">de Productos</string>
+    <string name="btn_salir">🚪 Salir</string>
+
+
+    <!-- START ACTIVITY - Header -->
+    <string name="app_titulo">Aluminova - Catálogo</string>
+    <string name="app_subtitulo">de Productos</string>
+    <string name="btn_login">LOGIN</string>
+    <string name="btn_mi_perfil">👤 Mi Perfil</string>
+    <string name="btn_cerrar_sesion">🚪 Salir</string>
+    <string name="desc_perfil">Perfil</string>
+
+    <!-- START ACTIVITY - Productos -->
+    <string name="titulo_productos_destacados">PRODUCTOS DESTACADOS</string>
+
+    <!-- START ACTIVITY - Navegación -->
+    <string name="nav_productos">PRODUCTOS</string>
+    <string name="nav_cotizacion">COTIZACIÓN</string>
+    <string name="nav_compras">COMPRAS</string>
+    <string name="nav_promociones">PROMOCIONES</string>
+    <string name="desc_productos">Productos</string>
+    <string name="desc_cotizacion">Cotización</string>
+    <string name="desc_compras">Compras</string>
+    <string name="desc_promociones">Promociones</string>
+
+    <!-- START ACTIVITY - Footer -->
+    <string name="footer_empresa">ALUMINIOS NOVA</string>
+
+    <!--inventario-->
+    <string name="filtro_stock_bajo">📊 Stock ≤ %1$d</string>
+    <string name="filtro_categoria">📦 %1$s</string>
+    <string name="btn_stock_bajo">📊 STOCK BAJO</string>
+    <string name="btn_categoria">📦 CATEGORIA</string>
+
+
+</resources>

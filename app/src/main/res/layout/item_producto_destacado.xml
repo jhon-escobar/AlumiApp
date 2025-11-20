@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="15dp"
+    app:cardElevation="8dp"
+    android:backgroundTint="#1A1A2E">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <!-- CheckBox para seleccionar -->
+        <CheckBox
+            android:id="@+id/checkBoxDestacado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/teal_200"
+            android:scaleX="1.2"
+            android:scaleY="1.2" />
+
+        <!-- Foto del producto -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="10dp"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="4dp">
+
+            <ImageView
+                android:id="@+id/imgProductoDestacado"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/combined_background"
+                android:background="@color/purple"
+                android:contentDescription="Foto del producto" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Info del producto -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <!-- Nombre -->
+            <TextView
+                android:id="@+id/tvNombreProductoDestacado"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/teal_200"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:maxLines="2"
+                android:ellipsize="end"
+                tools:text="Perfil de Aluminio L" />
+
+            <!-- Código -->
+            <TextView
+                android:id="@+id/tvCodigoDestacado"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/teal_200"
+                android:textSize="13sp"
+                android:drawableStart="@drawable/ic_baseline_qr_code_24"
+                android:drawablePadding="4dp"
+                app:drawableTint="@color/teal_200"
+                tools:text="AL-001" />
+
+            <!-- Precio -->
+            <TextView
+                android:id="@+id/tvPrecioDestacado"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/teal_200"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="💰 Bs. 25.50" />
+        </LinearLayout>
+
+        <!-- Icono de estrella (indicador visual) -->
+        <ImageView
+            android:id="@+id/imgEstrellaDestacado"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@android:drawable/star_big_on"
+            android:tint="#FFD700"
+            android:visibility="gone"
+            android:contentDescription="Destacado" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

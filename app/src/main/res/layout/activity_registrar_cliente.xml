@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/main"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:orientation="vertical"
+android:gravity="center"
+android:background="@drawable/fondo"
+tools:context=".clientes.RegistrarClienteActivity">
+
+<androidx.cardview.widget.CardView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="20dp"
+    app:cardCornerRadius="30dp"
+    app:cardElevation="20dp">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="619dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/combined_background"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/RText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Registrar Cliente"
+                android:textAlignment="center"
+                android:textColor="@color/teal_200"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/rText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Completar todos los datos"
+                android:textAlignment="center"
+                android:textColor="@color/teal_200"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+            <!-- Sección de Foto de Perfil -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" Foto de Perfil (Opcional)"
+                android:textColor="@color/teal_200"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="10dp">
+
+                <!-- Vista previa de la foto -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    app:cardCornerRadius="50dp"
+                    app:cardElevation="8dp">
+
+                    <ImageView
+                        android:id="@+id/img_preview_foto"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_baseline_person_24"
+                        android:background="@color/purple"
+                        android:contentDescription="Foto de perfil" />
+                </androidx.cardview.widget.CardView>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="15dp">
+
+                    <Button
+                        android:id="@+id/btn_seleccionar_foto"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:backgroundTint="@color/purple"
+                        android:text="📷 Seleccionar Foto"
+                        android:textColor="@color/teal_200"
+                        android:textSize="13sp"
+                        app:cornerRadius="15dp"
+                        app:strokeColor="@color/blue_border"
+                        app:strokeWidth="2dp" />
+
+                    <Button
+                        android:id="@+id/btn_quitar_foto"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_marginTop="5dp"
+                        android:backgroundTint="@android:color/transparent"
+                        android:text="❌ Quitar"
+                        android:textColor="@color/teal_200"
+                        android:textSize="12sp"
+                        android:visibility="gone"
+                        app:cornerRadius="15dp"
+                        app:strokeColor="@color/teal_200"
+                        app:strokeWidth="1dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"
+                android:background="@color/teal_200"
+                android:alpha="0.3" />
+            <!-- Información Personal -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="👤 Información Personal"
+                android:textColor="@color/teal_200"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <!-- Nombre -->
+
+            <EditText
+                android:id="@+id/register_username"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/custom_edittext"
+                android:drawableLeft="@drawable/ic_baseline_person_24"
+                android:drawablePadding="8dp"
+                android:hint="Nombre"
+                android:padding="8dp"
+                android:textColor="@color/teal_200"
+                android:textColorHint="@color/teal_200" />
+
+            <EditText
+                android:id="@+id/register_last_name"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/custom_edittext"
+                android:drawableLeft="@drawable/ic_baseline_supervisor_account_24"
+                android:drawablePadding="8dp"
+                android:hint="Apellido"
+                android:padding="8dp"
+                android:textColor="@color/teal_200"
+                android:textColorHint="@color/teal_200" />
+
+            <EditText
+                android:id="@+id/register_email"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/custom_edittext"
+                android:drawableLeft="@drawable/ic_baseline_email_24"
+                android:drawablePadding="8dp"
+                android:hint="Correo Electrónico"
+                android:inputType="textEmailAddress"
+                android:padding="8dp"
+                android:textColor="@color/teal_200"
+                android:textColorHint="@color/teal_200" />
+
+            <EditText
+                android:id="@+id/register_phone"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/custom_edittext"
+                android:drawableLeft="@drawable/ic_baseline_phone_iphone_24"
+                android:drawablePadding="8dp"
+                android:hint="Teléfono"
+                android:inputType="phone"
+                android:padding="8dp"
+                android:textColor="@color/teal_200"
+                android:textColorHint="@color/teal_200" />
+
+            <EditText
+                android:id="@+id/register_address"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/custom_edittext"
+                android:drawableLeft="@drawable/ic_baseline_location_on_24"
+                android:drawablePadding="8dp"
+                android:hint="Dirección"
+                android:padding="8dp"
+                android:textColor="@color/teal_200"
+                android:textColorHint="@color/teal_200" />
+
+            <!-- NUEVA: Contraseña -->
+            <EditText
+                android:id="@+id/register_password"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/custom_edittext"
+                android:drawableLeft="@drawable/ic_baseline_lock_24"
+                android:drawablePadding="8dp"
+                android:hint="Contraseña"
+                android:inputType="textPassword"
+                android:padding="8dp"
+                android:textColor="@color/teal_200"
+                android:textColorHint="@color/teal_200" />
+
+            <!-- NUEVA: Confirmar Contraseña -->
+            <EditText
+                android:id="@+id/register_password_confirm"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/custom_edittext"
+                android:drawableLeft="@drawable/ic_baseline_lock_24"
+                android:drawablePadding="8dp"
+                android:hint="Confirmar Contraseña"
+                android:inputType="textPassword"
+                android:padding="8dp"
+                android:textColor="@color/teal_200"
+                android:textColorHint="@color/teal_200" />
+
+            <!-- ProgressBar para feedback visual -->
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="15dp"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/registButton"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@color/purple"
+                android:text="Registrar"
+                android:textColor="@color/teal_200"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:cornerRadius="20dp"
+                app:strokeColor="@color/blue_border"
+                app:strokeWidth="2dp" />
+
+            <!-- Botón Volver -->
+            <Button
+                android:id="@+id/btnVolverLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="100dp"
+                android:background="@android:color/transparent"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:text="Volver al Login"
+                android:textColor="@color/teal_200"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.cardview.widget.CardView>
+
+</LinearLayout>

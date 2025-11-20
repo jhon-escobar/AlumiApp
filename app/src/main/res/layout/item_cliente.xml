@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="15dp"
+    app:cardElevation="8dp"
+    android:backgroundTint="#1A1A2E">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:baselineAligned="false">
+
+        <!-- Foto de perfil circular -->
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            app:cardCornerRadius="40dp"
+            app:cardElevation="4dp"
+            android:layout_gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/imgFotoPerfil"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_baseline_person_24"
+                android:background="@color/purple"
+                android:contentDescription="Foto de perfil" />
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Información del cliente -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Nombre -->
+            <TextView
+                android:id="@+id/tvNombreCliente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/teal_200"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                tools:text="Nombre Completo" />
+
+            <!-- Email -->
+            <TextView
+                android:id="@+id/tvEmailCliente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/teal_200"
+                android:textSize="14sp"
+                android:drawableStart="@drawable/ic_baseline_email_24"
+                android:drawablePadding="4dp"
+                app:drawableTint="@color/teal_200"
+                tools:text="email@ejemplo.com" />
+
+            <!-- Teléfono -->
+            <TextView
+                android:id="@+id/tvTelefonoCliente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/teal_200"
+                android:textSize="14sp"
+                android:drawableStart="@drawable/ic_baseline_phone_iphone_24"
+                android:drawablePadding="4dp"
+                app:drawableTint="@color/teal_200"
+                tools:text="78945612" />
+
+            <!-- Dirección -->
+            <TextView
+                android:id="@+id/tvDireccionCliente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/teal_200"
+                android:textSize="14sp"
+                android:drawableStart="@drawable/ic_baseline_location_on_24"
+                android:drawablePadding="4dp"
+                app:drawableTint="@color/teal_200"
+                tools:text="Barrio Otawa" />
+
+            <!-- Tipo de cliente -->
+            <TextView
+                android:id="@+id/tvTipoCliente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/custom_edittext"
+                android:padding="6dp"
+                android:textColor="@color/teal_200"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                tools:text="Minorista" />
+
+        </LinearLayout>
+
+        <!-- Botones de acción -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_gravity="center_vertical">
+
+            <!-- Botón Editar -->
+            <ImageButton
+                android:id="@+id/btnEditar"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_edit"
+                app:tint="@color/teal_200"
+                android:contentDescription="editar cliente"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Botón Eliminar -->
+            <ImageButton
+                android:id="@+id/btnEliminar"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_delete"
+                app:tint="#FF5252"
+                android:contentDescription="eliminar cliente" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

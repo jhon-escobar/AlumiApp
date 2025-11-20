@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" /> <!-- Permisos para foto -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" /> <!-- Características opcionales -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="alumiapp"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".reportes.DetalleReporteActivity"
+            android:exported="false" />
+        <activity
+            android:name=".compras.DetallePagoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".compras.DetalleCompraActivity"
+            android:exported="false" />
+        <activity
+            android:name=".compras.PagoStartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ofertas.OfertasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".carrito.CarritoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".productostart.ProductoStartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".promociones.PromocionesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".productostart.ListaProductoStartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".cotizaciones.ListaCotizacionesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".cotizaciones.CrearCotizacionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".cotizaciones.CotizacionesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".productos.ProductosDestacadosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".productos.EditarProductoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".productos.ListaProductosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".productos.RegistrarProductoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".usuarios.EditarUsuarioActivity"
+            android:exported="false" />
+        <activity
+            android:name=".clientes.EditarClienteActivity"
+            android:exported="false" />
+        <activity
+            android:name=".usuarios.ListaUsuariosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".usuarios.RegistrarUsuarioActivity"
+            android:exported="false" />
+        <activity
+            android:name=".clientes.ListaClientesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".clientes.RegistrarClienteActivity"
+            android:exported="false" />
+        <activity
+            android:name=".app.RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".usuarios.UsuariosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".reportes.ReportesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".compras.ComprasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".inventario.InventarioActivity"
+            android:exported="false" />
+        <activity
+            android:name=".envios.EnviosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ventas.VentasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".productos.ProductosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".pedidos.PedidosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".proveedores.ProveedoresActivity"
+            android:exported="false" />
+        <activity
+            android:name=".clientes.ClientesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".app.PanelActivity"
+            android:exported="false" />
+        <activity
+            android:name=".app.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".app.StartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".app.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
